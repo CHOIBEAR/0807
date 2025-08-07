@@ -1,0 +1,55 @@
+# 📘 FastAPI 복습 퀴즈 10문제 🧠
+# ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+# ❓ Q1. 다음 중 FastAPI 앱의 설정 정보를 담고 있는 파일은 무엇인가요?
+# ① routes.py 
+# ② info.py o
+# ③ root.py
+# ④ main.py 
+
+# ❓ Q2. `APIRouter()`와 `.add_api_route()`는 각각 어떤 역할을 하나요?
+# 💡답:APIRouter() 묶음으로 받아올 수 있는 라우터 객체 생성.
+#      add_api_route() 라우터의실제 경로URL 과 실행함수등록을 위해서.
+
+# ❓ Q3. HTML form 데이터를 받기 위해 FastAPI에서 사용하는 함수는?
+# ① FormData
+# ② RequestBody
+# ③ Form o
+# ④ Body
+
+# ❓ Q4. `app.mount("/", StaticFiles(...))`를 사용하는 목적은 무엇인가요?
+# 💡답: 정적파일 연동을 위해서.
+
+# ❓ Q5. FastAPI에서 Form 데이터를 받기 위해 설치해야 하는 패키지는?
+# ① python-html 
+# ② python-multipart o
+# ③ aiofiles
+# ④ form-handler 
+
+# ❓ Q6. 다음 중 API 문서를 Swagger UI로 띄우는 URL은?
+# ① /api
+# ② /swagger
+# ③ /api_docs o 
+# ④ /docs
+
+# ❓ Q7. `routes.py` 파일은 어떤 역할을 하나요?
+# 💡답:  routes.py는 `controller.root`에서 등록된 앱 리스트들을 순회하면서 각각의 URL과 함수들을
+#      APIRouter에 등록함 이후 등록된 라우터는 main.py로 넘어감.
+
+# ❓ Q8. `root.py`에 등록된 앱 리스트는 어떤 방식으로 실제 서비스에 연결되나요?
+# ① 직접 include
+# ② main.py에서 import
+# ③ routes.py에서 순환 등록 o
+# ④ index.html에서 호출
+
+# ❓ Q9. 아래 코드는 어떤 기능을 위한 설정인가요?
+
+# app.mount("/", StaticFiles(directory="static", html=True), name="static")
+
+# 💡답: index.html에 연동하기 위함.
+
+# ❓ Q10. index.html에 작성된 `<form>`은 FastAPI의 어떤 경로로 데이터를 전송하고,
+#         어떤 방식으로 처리가 되나요? 처리 함수는 어떤 모듈에 있나요?
+
+# 💡답: `/s2/` 경로로 `POST` 요청을 전송하며, `txt` 값을 `Form(...)`으로 받아 처리함  
+#       이 처리는 `service.app02.py` 모듈의 `post()` 함수에서 담당함
